@@ -31,7 +31,6 @@ class _AgendaState extends State<Agenda> {
     String fechaTexto = "${fecha!.day}/${fecha!.month}/${fecha!.year}";
     String horaTexto = hora!.format(context);
 
-    // verificar si ya existe ese horario
     for (var t in turnos) {
       if (t["fecha"] == fechaTexto && t["hora"] == horaTexto) {
         ScaffoldMessenger.of(context).showSnackBar(
